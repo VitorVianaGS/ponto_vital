@@ -1,11 +1,13 @@
-# Deploy na Vercel
+## Testando a aplicação
 
-Esta pasta é a raiz do projeto que deve ser importada na Vercel.
+Acesse: https://pontovital.vercel.app
 
-Configure as variáveis de ambiente:
-- DATABASE_URL: pooled connection string do Neon (com sslmode=require).
-- SESSION_SECRET: chave aleatória longa; gere com `openssl rand -base64 48`.
-- NODE_ENV: production (normalmente definido automaticamente pela Vercel).
+Todos os dados são **fictícios**, e o ambiente é uma demonstração acadêmica.
+No campo de login, use o **usuário** abaixo (também funciona com o e-mail).
 
-A entrada serverless é `api/index.ts`. Não execute `src/server.ts` na Vercel.
-Consulte `../LEIA-ME.md` para a ordem correta dos scripts SQL e limitações da demonstração.
+| Cargo | Usuário | Senha | O que pode fazer |
+|---|---|---|---|
+| Administrador | `demo.admin` | `DemoAdmin@2026` | Tudo: ver todas as tarefas, criar, delegar, encerrar internações e cadastrar profissionais |
+| Enfermeiro(a)-Chefe | `demo.chefe` | `DemoChefe@2026` | Ver todas as tarefas, criar, delegar, encerrar internações e cadastrar profissionais |
+| Enfermeiro(a) | `demo.enfermeiro` | `DemoEnf@2026` | Ver e dar baixa nas tarefas delegadas a ele |
+| Técnico(a) de Enfermagem | `demo.tecnico` | `DemoTec@2026` | Ver e dar baixa nas tarefas delegadas a ele |
